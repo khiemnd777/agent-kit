@@ -33,6 +33,12 @@ The delivery owner proactively updates this summary and affected tasks within au
 
 The dated maintenance entries below preserve earlier phase observations and approval boundaries. Their earlier open/pending-publication statements are historical; this section is the current PR #7 / v1.0.0 release status. The adoption template above remains uninitialized.
 
+## Retro skill — local Agent Kit update
+
+Khiêm approved porting the Church CMS retro skill and verifying the package. The [canonical skill](../.agents/skills/retro/SKILL.md), Claude mirror and Grok reference are complete. Package integrity, frontmatter, links, Grok freshness and all four exporter tests passed. The core lookup rule and shared retro index are deferred. Native discovery and behavior are NOT_RUN. [Implementation journal](engineering/skill-usage/records/KIT-RETRO/implementation-1.json).
+
+**HUMAN ACCEPTED:** Khiêm accepted the local package and authorized the commit and push to the separate Agent Kit repository. [Acceptance record](engineering/skill-usage/records/KIT-RETRO/human-acceptance-1.json).
+
 ## Code writing and review principles — 2026-11-27
 
 Khiêm approved the exact wording in chat. The seven principles are in [AGENTS.md](../AGENTS.md#keep-code-changes-simple). The Grok reference was regenerated and the two affected manifest hashes were updated. The approved text matches verbatim, all 114 manifest hashes match, and the four exporter tests pass.

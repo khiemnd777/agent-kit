@@ -80,6 +80,12 @@
       "source": "addyosmani/agent-skills"
     },
     {
+      "name": "retro",
+      "canonical": ".agents/skills/retro/SKILL.md",
+      "mirror": ".claude/skills/retro/SKILL.md",
+      "source": "church-cms"
+    },
+    {
       "name": "security-and-hardening",
       "canonical": ".agents/skills/security-and-hardening/SKILL.md",
       "mirror": ".claude/skills/security-and-hardening/SKILL.md",
@@ -221,6 +227,11 @@
       "canonical": ".agents/skills/planning-and-task-breakdown/SKILL.md",
       "mirror": ".claude/skills/planning-and-task-breakdown/SKILL.md",
       "sha256": "f80858ad76e18e26fb62001b426a4c2d4a1c72502be016ee99a7ae8aaaa10b58"
+    },
+    {
+      "canonical": ".agents/skills/retro/SKILL.md",
+      "mirror": ".claude/skills/retro/SKILL.md",
+      "sha256": "647cfee43f191835d130976257cfd378a6fad6b083fcec18e9459b51f4d4f39b"
     },
     {
       "canonical": ".agents/skills/security-and-hardening/SKILL.md",
@@ -613,6 +624,22 @@
         "source": "agent-kit contributors",
         "record": "docs/skills-provenance.md",
         "reason": "Approved P2.1: proportionate verification, focused repair planning and bounded coordination; KIT-TEMPLATE-APPLICATION-001 v1: representative rendered template fidelity; Approved KIT-CONTINUOUS-WORKFLOW-001 v1: single continuous workflow, developer-owned feedback/repairs, completed-change review/CI and scoped technical aids; 2026-11-05 lean refactor: task-triggered guidance, proportionate checks, continuity and progress-based completion; 2026-11-05 TASK-008: approved plan/approval boundary, code-first task ordering, ASCII UI preview, proactive state and skill contribution journal/source reporting; 2026-11-10 KIT-PLANNING-NOTES-2026-11-10: bounded planning documentation before implementation approval, preserving explicit read-only limits and ownership"
+      }
+    },
+    {
+      "path": ".agents/skills/retro/SKILL.md",
+      "sha256": "647cfee43f191835d130976257cfd378a6fad6b083fcec18e9459b51f4d4f39b",
+      "origin": {
+        "repository": "https://github.com/khiemnd777/church-cms",
+        "commit": "37dd251082a708703fcf46d57a33f2b3a4180410",
+        "path": ".agents/skills/retro/SKILL.md",
+        "git_blob_sha": "18fa1cb7e1884f6ed0b40b95b43367d9ffe1fa8f",
+        "license": "MIT"
+      },
+      "adaptation": {
+        "source": "agent-kit contributors",
+        "reason": "Translate and generalize the project-local retrospective workflow and example for Agent Kit.",
+        "record": "docs/skills-provenance.md"
       }
     },
     {
@@ -1031,6 +1058,22 @@
       }
     },
     {
+      "path": ".claude/skills/retro/SKILL.md",
+      "sha256": "647cfee43f191835d130976257cfd378a6fad6b083fcec18e9459b51f4d4f39b",
+      "origin": {
+        "repository": "https://github.com/khiemnd777/church-cms",
+        "commit": "37dd251082a708703fcf46d57a33f2b3a4180410",
+        "path": ".agents/skills/retro/SKILL.md",
+        "git_blob_sha": "18fa1cb7e1884f6ed0b40b95b43367d9ffe1fa8f",
+        "license": "MIT"
+      },
+      "adaptation": {
+        "source": "agent-kit contributors",
+        "reason": "Translate and generalize the project-local retrospective workflow and example for Agent Kit.",
+        "record": "docs/skills-provenance.md"
+      }
+    },
+    {
       "path": ".claude/skills/security-and-hardening/SKILL.md",
       "sha256": "4549688254258d5d6836a0f2d8cf606460a9baf426e9c644d3244a9973778ad3",
       "origin": {
@@ -1189,7 +1232,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "7aeaeaaafaca3817167d079e47aa50d66d28d4b549edcf83eb5769cc619d9ae5",
+      "sha256": "b4d0cfa7e62f8f449f59a0a84f7455286deaf09c5429098a49c5d54e153b7aab",
       "origin": {
         "license": "MIT",
         "source": "agent-kit contributors"
@@ -1253,7 +1296,7 @@
     },
     {
       "path": "docs/skills-catalog.md",
-      "sha256": "faa37bb54571d47276587e022294d6fe69e617320b391d927f4577c41442f9c8",
+      "sha256": "4a9e5ceff433aae508c426873512d5807bb0203715558ed61cca4db1a5b0d197",
       "origin": {
         "license": "MIT",
         "source": "agent-kit contributors"
@@ -1293,7 +1336,7 @@
     },
     {
       "path": "docs/verification-guide.md",
-      "sha256": "131cb8994fc12ac767f7c0cb6d8e21fb5c5108ce6428803f868dab2bcd694331",
+      "sha256": "da45fbc1e37a29ad9f44bdaf1f9588290fa58d43c32d40d9087e7119b12ae4f7",
       "origin": {
         "license": "MIT",
         "source": "agent-kit contributors"
@@ -1301,7 +1344,7 @@
     },
     {
       "path": "docs/skills-provenance.md",
-      "sha256": "0f8f999be4c4bfb5815d9083627c6d1c75268b7e2a1054faf59285084633d21c",
+      "sha256": "84d22476d10ed1b03e8b31ba8cf3874bc4e1ebb2494b5d8aa4a7880e6fa81631",
       "origin": {
         "source": "agent-kit contributors",
         "license": "MIT"
@@ -1679,7 +1722,7 @@
     },
     {
       "path": "docs/grok/agent-kit-reference.md",
-      "sha256": "4616c44989d76914e6d10c45d9a0fad45f45a43c48767f772bfbd9820d233779",
+      "sha256": "5e1d548fdf797e36373cf808e32607e17a4ece7b93c580c016063fd2ea84b493",
       "origin": {
         "license": "MIT",
         "source": "agent-kit contributors"
@@ -1695,7 +1738,7 @@
     },
     {
       "path": "tests/test_export_grok.py",
-      "sha256": "6c80c71efc722925aeea390fd3618c5db533ae779f4f9c42b5ccf2a228c77848",
+      "sha256": "7d9c77c021f695c3cf15841e8b6c7de93d93ff99dfaab8e78f0a3c6ebc911c71",
       "origin": {
         "license": "MIT",
         "source": "agent-kit contributors"
@@ -1703,7 +1746,7 @@
     },
     {
       "path": "docs/assets/readme-badges.svg",
-      "sha256": "0508b98a15216309a77e97c02720ab6b6a382f4083bbde9ff71276e0350bbdf6",
+      "sha256": "11471d3e91092d9c4e51f6cb7d2b04449ca0772b108274a3bf4daf9de3736bd7",
       "origin": {
         "license": "MIT",
         "source": "agent-kit contributors"

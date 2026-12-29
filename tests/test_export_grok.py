@@ -48,7 +48,8 @@ class ExportTests(unittest.TestCase):
 
     def test_export_includes_licenses_and_skills_but_excludes_live_history(self):
         content = exporter.sources()
-        self.assertEqual(17, sum(p.endswith("SKILL.md") for p in content))
+        self.assertEqual(18, sum(p.endswith("SKILL.md") for p in content))
+        self.assertIn(".agents/skills/retro/SKILL.md", content)
         self.assertIn("LICENSE", content)
         self.assertIn(".agents/ADDY-AGENT-SKILLS-LICENSE", content)
         self.assertNotIn("docs/project-state.md", content)

@@ -6,6 +6,10 @@ This is for kit maintainers, not required reading for application tasks.
 
 The sixteen engineering skills derive from 26 instruction-only files at [addyosmani/agent-skills commit 1401c8b8030e023baeebb31781a6653fe8e93026](https://github.com/addyosmani/agent-skills/tree/1401c8b8030e023baeebb31781a6653fe8e93026). Twenty-three canonical upstream files are adapted: all sixteen entrypoints plus definition-of-done, orchestration-patterns and the accessibility, observability, performance, security and testing references. Three upstream files retain original bytes: the MIT notice and the hardening/optimization pattern references. Original origin/pin/blob metadata remains in the manifest; adaptation means maintained local content, not byte equality with the original blob.
 
+### Retro — Church CMS adaptation
+
+The [retro skill](../.agents/skills/retro/SKILL.md) adapts the Church CMS `.agents/skills/retro/SKILL.md` at commit `37dd251082a708703fcf46d57a33f2b3a4180410`. It brings the four-step, evidence-based retrospective and note conventions to Agent Kit in English. A generic example replaces the Church CMS workbook reference. The skill uses each adopting project's existing note and index conventions when available. The canonical skill and Claude mirror have identical bytes. The skill is maintained under the Agent Kit MIT license and is outside the pinned upstream inventory.
+
 ### Historical adaptations
 
 Historical authority and maintenance evidence: [KIT-CONTINUOUS-WORKFLOW-001 v1 / TASK-007](tasks/TASK-007.md). Nine process-oriented skills were rewritten as focused aids, seven technical entrypoints route to the same workflow, and shared completion/orchestration/template references align with continuous delivery. Developer-owned fast tests, completed-change review/CI and usable-flow acceptance replace per-edit approval/review cycles. Normal in-scope test/config repairs remain developer work; shared infrastructure faults have an owner. No new harness is part of this task.

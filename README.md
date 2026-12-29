@@ -9,7 +9,7 @@ Agree on the plan. Build the approved scope. Review the evidence.
 
 **Field-tested across multiple SME projects.**
 
-<img src="docs/assets/readme-badges.svg" alt="Version 1.0.0 · 17 technical skills · MIT license" width="368" height="28">
+<img src="docs/assets/readme-badges.svg" alt="Version 1.0.0 · 18 technical skills · MIT license" width="368" height="28">
 
 **Support:** [Claude · Codex · Gemini · Cursor · Grok](#support)
 
@@ -138,7 +138,7 @@ Wait for my approval, then apply the plan and verify the integration.
 | Component | What it helps you do | Start here |
 | --- | --- | --- |
 | **Shared instructions** | Establish the planning, approval, implementation, and handoff rules. | [AGENTS.md](AGENTS.md) |
-| **17 technical skills** | Apply focused guidance to the task at hand. Claude skills mirror the canonical sources byte for byte. | [Skill catalog](docs/skills-catalog.md) |
+| **18 technical skills** | Apply focused guidance to the task at hand. Claude skills mirror the canonical sources byte for byte. | [Skill catalog](docs/skills-catalog.md) |
 | **Three optional roles** | Assign bounded exploration, implementation, or review through client-specific adapters. | [Roles and model routing](docs/model-routing.md) |
 | **Project records** | Keep context, plans, state, and task evidence available across sessions. | [Task and record guide](docs/tasks/README.md) |
 | **TechNote** | Explain results through text, diagrams, interactive websites, or video, when tools are available. | [Explanation method](docs/technote.md) |

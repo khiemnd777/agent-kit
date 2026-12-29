@@ -100,11 +100,11 @@ for folder in (".agents/skills", ".claude/skills"):
     directory = scoped_path(folder, directory=True)
     if directory is not None:
         actual = {p.parent.name for p in directory.glob("*/SKILL.md")}
-        if actual != expected or len(actual) != 17:
+        if actual != expected or len(actual) != 18:
             errors.append("Skill inventory mismatch: " + folder)
 if errors:
     raise SystemExit("\n".join(errors))
-print("PASS: inventory hashes, mirror bytes, 17 skills per root; "
+print("PASS: inventory hashes, mirror bytes, 18 skills per root; "
       + str(len(canonical_upstream) - adapted) + " original / " + str(adapted) + " adapted upstream files")
 PY
 ```
