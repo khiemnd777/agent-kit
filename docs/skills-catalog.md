@@ -1,6 +1,6 @@
 # Skills catalog
 
-Seventeen optional technical skills are available. The [lean core](../AGENTS.md) governs delivery; skills do not grant authority or replace the required planning → approval → implementation workflow. Choose only the skill whose techniques resolve a **current** need; do not preload a catalog or start every session with a meta-skill.
+Eighteen optional technical skills are available. The [lean core](../AGENTS.md) governs delivery; skills do not grant authority or replace the required planning → approval → implementation workflow. Choose only the skill whose techniques resolve a **current** need; do not preload a catalog or start every session with a meta-skill.
 
 | Need | Skill |
 | --- | --- |
@@ -19,6 +19,7 @@ Seventeen optional technical skills are available. The [lean core](../AGENTS.md)
 | Measured performance issue or explicit target | performance-optimization |
 | Missing signal for an operational question | observability-and-instrumentation |
 | Material architecture/contract/operations documentation | documentation-and-adrs |
+| Requested retrospective, evidence-backed lessons and prevention checks | [retro](../.agents/skills/retro/SKILL.md) |
 | Requested TechNote medium or substantive explanation | technote |
 | Help selecting a skill | using-agent-skills |
 
